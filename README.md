@@ -1,33 +1,23 @@
-# Falcon Town Greens – Premium Residential Community Website
+# Falcon Town Greens – Premium Residential Community Platform
 
-<p align="center">
-  <img src="landing-page.png" width="1000" />
-</p>
+Falcon Town Greens is a modern real estate web platform developed to represent an elite residential community located on Islamabad International Airport Avenue.
 
-Falcon Town Greens is a premium residential real estate platform developed to represent an elite housing community located on Islamabad International Airport Avenue.
-
-This project focuses on delivering a modern, high-end digital experience aligned with luxury residential branding and structured investment presentation.
+The website focuses on delivering a premium digital experience aligned with luxury living, structured investment presentation, and seamless user navigation.
 
 ---
 
 ## 🚀 Project Overview
 
-Falcon Town Greens required a strong digital presence that communicates:
+This platform was designed and developed to establish a strong digital identity for Falcon Town Greens. The objective was to communicate:
 
-- Premium residential positioning  
-- Modern urban community planning  
-- Structured investment opportunities  
-- Clear navigation and inquiry flow  
+- Elite residential positioning  
+- Modern community planning  
+- Structured property information  
+- Clear inquiry and contact flow  
 
-The objective was to design and implement a visually impactful website that balances elegance, usability, and performance while guiding users toward action.
+The layout architecture guides users naturally from discovery to engagement through carefully structured sections including landing presentation, gallery showcase, blog updates, and contact integration.
 
-The layout architecture was carefully structured to:
-
-- Establish strong first impression via hero section  
-- Present amenities and project highlights clearly  
-- Showcase master planning and residential visuals  
-- Integrate strong call-to-action sections  
-- Maintain consistent branding across all devices  
+Special attention was given to maintaining clean typography, visual hierarchy, and consistent brand aesthetics across the entire interface.
 
 ---
 
@@ -44,34 +34,42 @@ The layout architecture was carefully structured to:
 
 - Front-End Development  
 - UI/UX Layout Implementation  
-- Design-to-Code Execution  
+- Design-to-Code Translation  
 - Responsive Optimization  
 - Component Structuring  
-- Performance Enhancement  
+- Performance Refinement  
 
-I focused on maintaining pixel-level accuracy, clean layout hierarchy, and scalable front-end structure.
+The focus was on maintaining pixel-level accuracy and a clean, scalable front-end structure.
 
 ---
 
 ## 📸 Screenshots
 
+### 🏠 Landing Page
 <p align="center">
-  <img src="landing-page.png" width="900" />
+  <img src="landing-page.png" width="700"/>
 </p>
 
+---
+
+### 🖼 Gallery Section
 <p align="center">
-  <img src="Gallery.png" width="900" />
+  <img src="Gallery.png" width="500"/>
 </p>
 
+---
+
+### 📝 Blog Section
 <p align="center">
-  <img src="Contact-us.png" width="900" />
+  <img src="Blogs.png" width="500"/>
 </p>
 
+---
+
+### 📩 Contact Page
 <p align="center">
-  <img src="Blogs.png" width="900" />
+  <img src="Contact-Us.png" width="500"/>
 </p>
-
-
 
 ---
 
@@ -83,13 +81,11 @@ https://falcontowngreens.com/
 
 ## 🔒 Confidentiality Notice
 
-The complete source code cannot be shared publicly due to client confidentiality agreements.  
-This repository serves as a professional showcase of the front-end implementation and UI architecture.
+The full source code cannot be shared publicly due to client confidentiality agreements.  
+This repository serves as a professional showcase of the front-end development and UI implementation.
 
 ---
 
 ## 📌 Project Type
 
-Real Estate | Premium Residential Community | Front-End Development
-
----
+Real Estate | Residential Community | Front-End Development
